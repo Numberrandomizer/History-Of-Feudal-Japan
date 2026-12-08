@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feudal Japan: Era of the Samurai (1185–1603)</title>
+    <style>
+        /* Base Styles & Traditional Colour Palette */
+        :root {
+            --bg-parchment: #f4f1ea;
+            --text-ink: #2b2b2b;
+            --accent-crimson: #9e2a2b;
+            --accent-gold: #c59b27;
+            --card-bg: #ffffff;
+            --border-subtle: #dcd6c8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-parchment);
+            color: var(--text-ink);
+            line-height: 1.7;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--text-ink);
+            color: var(--bg-parchment);
+            text-align: center;
+            padding: 4rem 1.5rem;
+            border-bottom: 5px solid var(--accent-crimson);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--accent-gold);
+            font-style: italic;
+        }
+
+        nav {
+            background-color: var(--accent-crimson);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 1rem 1.5rem;
+            display: block;
+            font-family: sans-serif;
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #7a1c1d;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: var(--accent-crimson);
+            border-bottom: 2px solid var(--border-subtle);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* Timeline Cards */
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-subtle);
+            border-top: 4px solid var(--accent-crimson);
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            color: var(--text-ink);
+            margin-bottom: 0.25rem;
+        }
+
+        .card .dates {
+            display: inline-block;
+            font-family: sans-serif;
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: var(--accent-crimson);
+            margin-bottom: 1rem;
+        }
+
+        /* Social Hierarchy Pyramid/List */
+        .hierarchy-list {
+            list-style: none;
+        }
+
+        .hierarchy-item {
+            background-color: var(--card-bg);
+            border-left: 5px solid var(--accent-gold);
+            margin-bottom: 1rem;
+            padding: 1rem 1.5rem;
+            border-radius: 0 4px 4px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .hierarchy-item strong {
+            font-size: 1.15rem;
+            color: var(--accent-crimson);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        /* Key Figures Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card-bg);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        th {
+            background-color: var(--text-ink);
+            color: #ffffff;
+            font-family: sans-serif;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        tr:hover {
+            background-color: #faf8f5;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-ink);
+            color: var(--bg-parchment);
+            text-align: center;
+            padding: 2rem 1rem;
+            font-family: sans-serif;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Feudal Japan</h1>
+        <p>The Age of the Shoguns, Daimyo, and Samurai (1185–1603)</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#eras">Major Eras</a></li>
+            <li><a href="#hierarchy">Social Hierarchy</a></li>
+            <li><a href="#unifiers">The Three Unifiers</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Overview Section -->
+        <section id="overview">
+            <h2>What Was Feudal Japan?</h2>
+            <p>Feudal Japan refers to a period in Japanese history when powerful regional families (daimyo) and the military power of warlords (shoguns) ruled the country. While the Emperor remained the symbolic and religious head of state in Kyoto, true political and military authority rested with the shogunate.</p>
+            <p>This era saw the rise of the <strong>samurai</strong> warrior class, the strict code of honour known as <strong>Bushido</strong>, and centuries of civil war that eventually led to a unified, peaceful nation.</p>
+        </section>
+
+        <!-- Major Eras Section -->
+        <section id="eras">
+            <h2>Major Historical Eras</h2>
+            <div class="timeline-grid">
+                <article class="card">
+                    <h3>Kamakura Period</h3>
+                    <span class="dates">1185 – 1333</span>
+                    <p>Minamoto no Yoritomo established the first military government (bakufu) in Kamakura. This era saw the rise of Zen Buddhism and the successful defence against two massive Mongol invasions.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Muromachi Period</h3>
+                    <span class="dates">1336 – 1573</span>
+                    <p>Ruled by the Ashikaga shogunate in Kyoto, this period was marked by cultural flourishing—including Noh theatre and the tea ceremony—alongside weakening central control.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Sengoku (Warring States)</h3>
+                    <span class="dates">1467 – 1603</span>
+                    <p>Triggered by the Onin War, Japan fractured into dozens of independent domains locked in constant warfare. Firearms were introduced by Portuguese traders, transforming samurai tactics.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Edo Period</h3>
+                    <span class="dates">1603 – 1868</span>
+                    <p>Often considered late-feudal, Tokugawa Ieyasu unified Japan and established a strict social order and policy of national isolation (Sakoku) that brought over 250 years of peace.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Social Hierarchy Section -->
+        <section id="hierarchy">
+            <h2>The Feudal Social Hierarchy</h2>
+            <p>Society in feudal Japan was divided into rigid hereditary classes based on Confucian ideals of societal contribution:</p>
+            <ul class="hierarchy-list">
+                <li class="hierarchy-item">
+                    <strong>1. The Emperor & Imperial Court</strong>
+                    Held the highest social rank as a divine figurehead, though they possessed little actual political or military power.
+                </li>
+                <li class="hierarchy-item">
+                    <strong>2. Shogun & Daimyo</strong>
+                    The Shogun was the supreme military dictator. Beneath him were the Daimyo, powerful feudal lords who governed vast estates and maintained private armies.
+                </li>
+                <li class="hierarchy-item">
+                    <strong>3. Samurai</strong>
+                    The elite warrior class who served the Daimyo. They were the only class permitted to carry two swords and were expected to live by Bushido.
+                </li>
+                <li class="hierarchy-item">
+                    <strong>4. Peasants & Farmers</strong>
+                    Ranked above artisans and merchants because they produced the food essential for society, though they faced heavy taxation.
+                </li>
+                <li class="hierarchy-item">
+                    <strong>5. Artisans</strong>
+                    Craftspeople who produced practical and artistic goods, including swords, pottery, textiles, and woodblock prints.
+                </li>
+                <li class="hierarchy-item">
+                    <strong>6. Merchants</strong>
+                    Placed at the bottom of the main hierarchy because they profited from the labour of others without producing goods themselves, despite often becoming quite wealthy.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Key Figures Section -->
+        <section id="unifiers">
+            <h2>The Three Great Unifiers</h2>
